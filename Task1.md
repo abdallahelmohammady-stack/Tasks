@@ -1,4 +1,4 @@
-1.Network Fundamentals: IP Addresses and Domain Name System
+1- Network Fundamentals: IP Addresses and Domain Name System
 
 Purpose of an IP Address:
 
@@ -8,7 +8,7 @@ Purpose of the Domain Name System (DNS):
 
 While networking hardware relies on numerical IP addresses to route traffic, human users find text-based domain names far easier to remember. The Domain Name System operates as a distributed directory service for the internet, performing automated resolution between human-readable domain names and their corresponding numerical IP addresses. When a user inputs a domain name into a web browser, DNS queries retrieve the associated IP address so the client application can initiate a connection to the correct web server.
 
-2. Linux Core Commands Reference
+2- Linux Core Commands Reference
 
  2.1 File and Directory Navigation
 
