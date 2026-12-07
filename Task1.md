@@ -1,4 +1,4 @@
-1. Network Fundamentals: IP Addresses and Domain Name System
+1.Network Fundamentals: IP Addresses and Domain Name System
 
 Purpose of an IP Address:
 
